@@ -1,0 +1,40 @@
+{
+  "name": "firstring",
+  "version": "1.0.0",
+  "description": "A phone receptionist for plumbing, HVAC and electrical businesses. It answers your calls as an automated assistant, asks about the job, books it into a free arrival window, puts urgent calls through to you and texts you a summary of every call. Runs on your own Twilio number; you host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/firstring",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/firstring.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/firstring/issues"
+  },
+  "keywords": [
+    "phone",
+    "receptionist",
+    "voice",
+    "twilio",
+    "plumbing",
+    "hvac",
+    "electrician",
+    "booking",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0"
+  }
+}

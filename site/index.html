@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firstring: a phone receptionist for trades</title>
+  <meta name="description" content="Firstring answers your business calls as an automated assistant, asks about the job, books it into a free arrival window, puts urgent calls through to you and texts you a summary. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#FFF8F0">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Firstring" width="150" height="44">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/firstring#install-it">Install</a><a href="https://github.com/amancollective/firstring">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Answer every call, <em>even under a sink.</em></h1>
+      <p>For plumbing, HVAC and electrical businesses. Firstring picks up when you can't, asks about the job, books it into a free arrival window, puts emergencies straight through to you and texts you a summary of every call.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/firstring#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Firstring's call list for a made-up plumbing company. Seven calls were answered in 7 days: four booked, one put through to the owner and one outside the area. The latest call, from Dana, booked a leaking water heater for Thursday 9 to 11 AM at 22 Oak Avenue.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Answers in your name</b>Day and night, on your own Twilio number. It tells every caller it's an automated assistant.</li>
+        <li><b>Asks, then books</b>What the job is, the address and zip code, and their name, then offers two free arrival windows and books the one they choose.</li>
+        <li><b>Urgent calls reach you</b>A burst pipe or a gas smell is put straight through to your mobile. If you miss it, the caller is told you'll call back.</li>
+        <li><b>A text after every call</b>Who called, what they need, where, and when it's booked. Bookings show up in your calendar, or go to your job software.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>It only says what you set</h2>
+      <p>Every word Firstring says comes from its code and your settings. It works out what the caller said by matching words, or, if you add a Claude API key, with Claude, which understands far more ways of saying things. Either way, the understanding only fills in blanks. Prices are only the ranges you set, times are only your free windows, and anything else gets a message to you.</p>
+<pre>docker run -d -p 8080:8080 -v firstring-data:/data \
+  -e FIRSTRING_PASSWORD='choose-a-long-password' \
+  -e FIRSTRING_PUBLIC_URL='https://line.yourbusiness.com' \
+  firstring</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Firstring is made by Aman Dudeja. To get it answering your calls, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Firstring is open source under the GNU AGPL, version 3. The demo's company, callers and prices are made up. Twilio, Claude and Anthropic are trademarks of their owners; Firstring isn't made by Twilio.</footer>
+</body>
+</html>

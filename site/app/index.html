@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FFF8F0">
+<title>Firstring</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with a made-up plumbing company, all in this tab. Nobody here is real and nothing is sent. <a href="../">About Firstring</a></div>
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Firstring" width="220" height="68">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+<div id="shell" class="shell" hidden>
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/"><img src="../logo.svg" alt="Firstring" width="150" height="47"></a>
+    <a href="#/calls" data-nav="calls">Calls</a>
+    <a href="#/bookings" data-nav="bookings">Bookings</a>
+    <a href="#/try" data-nav="try">Try a call</a>
+    <a href="#/services" data-nav="services">Services and prices</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <a href="#/logs" data-nav="logs">Logs</a>
+    <p class="care">Firstring tells every caller it's an automated assistant, and only quotes the price ranges you set.</p>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

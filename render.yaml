@@ -1,0 +1,27 @@
+# Lets "Deploy to Render" set up Firstring in a few clicks. Your calls and bookings are
+# kept on a disk, which needs one of Render's paid plans.
+services:
+  - type: web
+    name: firstring
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: firstring-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: FIRSTRING_PASSWORD
+        generateValue: true
+      - key: FIRSTRING_SECRET
+        generateValue: true
+      - key: FIRSTRING_DATA_DIR
+        value: /var/data
+      - key: FIRSTRING_TRUST_PROXY
+        value: "1"
+      - key: FIRSTRING_PUBLIC_URL
+        sync: false
